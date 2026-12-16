@@ -13,4 +13,4 @@ Early-stage. Methodology, datasets and results will be added as the work is docu
 
 ## Portfolio
 
-https://dr-jeremiahkiiru.github.io/jeremiah-kiru-portfolio/
+https://dr-jeremiahkiiru.github.io/
